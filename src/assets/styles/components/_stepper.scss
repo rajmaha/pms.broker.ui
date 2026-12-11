@@ -1,0 +1,103 @@
+.breadcrumbs p {
+    margin-block-end: 0px;
+    margin-block-start: 0px;
+    margin-bottom: 0px;
+  }
+  .breadcrumbs {
+    margin: 1rem 0px;
+    padding: 0px;
+    font-size: 0px;
+    line-height: 0px;
+    display: inline-block;
+    zoom: 1;
+    vertical-align: top;
+  
+    li {
+      position: relative;
+      margin: 0px 0px;
+      padding: 0px;
+      list-style: none;
+      list-style-image: none;
+      display: inline-block;
+      *display: inline;
+      zoom: 1;
+      vertical-align: top;
+      border-left: 1px solid #ccc;
+      transition: 0.3s ease;
+      font-size: 12px;
+  
+      p {
+        display: block;
+        line-height: 40px;
+        color: #757575;
+        padding: 0px 15px 0px 25px;
+        text-decoration: none;
+        background: #fff;
+        border: 1px solid #ddd;
+        white-space: nowrap;
+        overflow: hidden;
+        transition: 0.3s ease;
+      }
+      &:before {
+        content: "";
+        position: absolute;
+        right: -9px;
+        top: -1px;
+        z-index: 2;
+        border-left: 10px solid #fff;
+        border-top: 22px solid transparent;
+        border-bottom: 22px solid transparent;
+        transition: 0.3s ease;
+      }
+      &:after {
+        content: "";
+        position: absolute;
+        right: -10px;
+        top: -1px;
+        z-index: 1;
+        border-left: 10px solid #ccc;
+        border-top: 22px solid transparent;
+        border-bottom: 22px solid transparent;
+      }
+  
+      &.active {
+        p {
+        color: #fff;
+        background: $primary;
+      }
+      &:before {
+        border-left: 10px solid $primary;
+      }
+    }
+      &:hover{
+        &:before {
+        border-left: 10px solid #dcdcdc;
+      }
+      p {
+        color: #000;
+        background: #dcdcdc;
+      }
+    }
+      
+    }
+  }
+  
+  ul.breadcrumbs li.first {
+    border-left: none;
+  }
+  ul.breadcrumbs li.first p {
+    font-size: 18px;
+    padding-left: 20px;
+    border-radius: 5px 0px 0px 5px;
+  }
+  ul.breadcrumbs li.last:before {
+    display: none;
+  }
+  ul.breadcrumbs li.last:after {
+    display: none;
+  }
+  ul.breadcrumbs li.last p {
+    padding-right: 20px;
+    border-radius: 0px 40px 40px 0px;
+  }
+  
